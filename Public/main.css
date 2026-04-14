@@ -1,0 +1,58 @@
+@import "tailwindcss";
+
+.dropdowndeep ul {
+    display: none;
+}
+.dropdowndeep:hover ul {
+    display: grid;
+}
+a.megamenu1:hover div.megamenu1-menue
+{
+    display: flex;
+}
+.megamenu1-menue li.active-item,.megamenu2-menue li.active-item
+{   
+    position: relative;
+    color: black;
+}
+.megamenu1-menue li.active-item::after,.megamenu2-menue li.active-item::after
+{
+    content: "";
+    width: 130%;
+    height: 2px;
+    position: absolute;
+    bottom: -15px;
+    left: -5px;
+    background-color: black;
+}
+
+.megamenu2-menue div.sections li
+{       
+    color: rgba(0, 0, 0, 0.671);
+    font-size: 14px;
+    font-weight: 500 ;
+    transition: 0.3s;
+}
+.megamenu2-menue div.sections p{
+   position: relative;
+   color: black;
+   font-weight: 600 ;
+   font-size: 16px;
+   margin-bottom: 25px;
+}
+.megamenu2-menue div.sections p::after
+{
+    content: "";
+    width: 80%;
+    height: 1px;
+    background-color:#e5e7eb ;
+    position: absolute;
+    left: 0;
+    top: 32px;
+}   
+.megamenu2-menue div.sections li:hover
+{
+    color: black; 
+    transform: translateX(2px);   
+}
+

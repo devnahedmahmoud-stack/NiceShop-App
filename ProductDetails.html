@@ -1,0 +1,909 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ProductDetails-NiceShop</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="./Public/main.css">
+</head>
+
+<body>
+    <header class="grid sticky top-0 w-full z-50">
+        <div class="bg-[#f8f8f8] py-2 flex xl:px-20 px-2 lg:justify-between justify-center ">
+            <div class="gap-2 lg:flex hidden"><svg xmlns="http://www.w3.org/2000/svg" width="18" height="18"
+                    viewBox="0 0 24 24" fill="currentColor"
+                    class="icon icon-tabler icons-tabler-filled icon-tabler-phone">
+                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                    <path
+                        d="M9 3a1 1 0 0 1 .877 .519l.051 .11l2 5a1 1 0 0 1 -.313 1.16l-.1 .068l-1.674 1.004l.063 .103a10 10 0 0 0 3.132 3.132l.102 .062l1.005 -1.672a1 1 0 0 1 1.113 -.453l.115 .039l5 2a1 1 0 0 1 .622 .807l.007 .121v4c0 1.657 -1.343 3 -3.06 2.998c-8.579 -.521 -15.418 -7.36 -15.94 -15.998a3 3 0 0 1 2.824 -2.995l.176 -.005h4z" />
+                </svg>
+                <h6 class="text-sm">Need help? Call us: <span class="hover:underline cursor-pointer">+1 (234)
+                        567-890</span></h6>
+            </div>
+
+            <div id="default-carousel" class="relative w-1/3" data-carousel="slide">
+                <!-- Carousel wrapper -->
+                <div class="relative overflow-hidden rounded-base">
+                    <!-- Item 1 -->
+                    <div class="duration-700 ease-in-out flex" data-carousel-item>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                            fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-coin">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path
+                                d="M17 3.34a10 10 0 1 1 -15 8.66l.005 -.324a10 10 0 0 1 14.995 -8.336zm-5 2.66a1 1 0 0 0 -1 1a3 3 0 1 0 0 6v2a1.024 1.024 0 0 1 -.866 -.398l-.068 -.101a1 1 0 0 0 -1.732 .998a3 3 0 0 0 2.505 1.5h.161a1 1 0 0 0 .883 .994l.117 .007a1 1 0 0 0 1 -1l.176 -.005a3 3 0 0 0 -.176 -5.995v-2c.358 -.012 .671 .14 .866 .398l.068 .101a1 1 0 0 0 1.732 -.998a3 3 0 0 0 -2.505 -1.501h-.161a1 1 0 0 0 -1 -1zm1 7a1 1 0 0 1 0 2v-2zm-2 -4v2a1 1 0 0 1 0 -2z" />
+                        </svg>
+                        <h6 class="top-1/2">30 days
+                            money back guarantee</h6>
+                    </div>
+                    <!-- Item 2 -->
+                    <div class="duration-700 ease-in-out flex" data-carousel-item>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-gift">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M3 8m0 1a1 1 0 0 1 1 -1h16a1 1 0 0 1 1 1v2a1 1 0 0 1 -1 1h-16a1 1 0 0 1 -1 -1z" />
+                            <path d="M12 8l0 13" />
+                            <path d="M19 12v7a2 2 0 0 1 -2 2h-10a2 2 0 0 1 -2 -2v-7" />
+                            <path
+                                d="M7.5 8a2.5 2.5 0 0 1 0 -5a4.8 8 0 0 1 4.5 5a4.8 8 0 0 1 4.5 -5a2.5 2.5 0 0 1 0 5" />
+                        </svg>
+                        <h6 class="top-1/2">20% off on
+                            your first order</h6>
+                    </div>
+                    <!-- Item 3 -->
+                    <div class="duration-700 ease-in-out flex" data-carousel-item>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-truck">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M7 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M5 17h-2v-11a1 1 0 0 1 1 -1h9v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5" />
+                        </svg>
+                        <h6 class="top-1/2">Free
+                            shipping on orders over $50</h6>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:flex hidden">
+                <select>
+                    <option value=""><a href="">English</a></option>
+                    <option value=""><a href="">Spanish</a></option>
+                    <option value=""><a href="">French</a></option>
+                    <option value=""><a href="">Dutch</a></option>
+                </select>
+                <button>usd</button>
+            </div>
+        </div>
+        <div class="bg-white py-6 flex justify-between xl:px-20 px-2">
+            <a href="./index.html" class="text-3xl font-bold">NiceShop</a>
+            <div class="relative w-1/3 xl:flex hidden">
+                <input type="text" placeholder="Search for products"
+                    class="border border-gray-400 rounded-md px-4 py-2 w-full h-12">
+                <button
+                    class="w-18 h-10 rounded-xl bg-[#252223] flex items-center justify-center text-white cursor-pointer absolute top-1 right-2">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-search">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                        <path d="M21 21l-6 -6" />
+                    </svg></button>
+            </div>
+            <div class="flex justify-center items-center xl:gap-4 lg:gap-8 md:gap-4 gap-3">
+                <div class="xl:hidden flex"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24"
+                        viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-search">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M10 10m-7 0a7 7 0 1 0 14 0a7 7 0 1 0 -14 0" />
+                        <path d="M21 21l-6 -6" />
+                    </svg></div>
+                <a href=""><svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-user">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M8 7a4 4 0 1 0 8 0a4 4 0 0 0 -8 0" />
+                        <path d="M6 21v-2a4 4 0 0 1 4 -4h4a4 4 0 0 1 4 4v2" />
+                    </svg></a>
+
+                <div class="relative sm:flex hidden">
+                    <a href="" class="">
+                        <div
+                            class="bg-black text-white text-[10px] font-medium rounded-full absolute -top-4 -right-3 w-5 h-5 flex items-center justify-center">
+                            0
+                        </div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-heart">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="relative">
+                    <a href="">
+                        <div
+                            class="bg-black text-white text-[10px] font-medium rounded-full absolute -top-4 -right-3 w-5 h-5 flex items-center justify-center">
+                            3</div>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-shopping-cart">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M6 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 19m-2 0a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                            <path d="M17 17h-11v-14h-2" />
+                            <path d="M6 5l14 1l-1 7h-13" />
+                        </svg>
+                    </a>
+                </div>
+                <div class="xl:hidden flex">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-menu-2">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M4 6l16 0" />
+                        <path d="M4 12l16 0" />
+                        <path d="M4 18l16 0" />
+                    </svg>
+                </div>
+
+            </div>
+        </div>
+        <div class="bg-[#252223] py-3 px-20  relative xl:flex hidden">
+            <ul class="flex text-[#c9c0b6] gap-8">
+                <li><a href="./index.html" class="hover:text-white">Home</a></li>
+                <li><a href="" class="hover:text-white">About</a></li>
+                <li><a href="./Category.html" class="hover:text-white">Category</a></li>
+                <li><a href="./ProductDetails.html" class="text-white hover:text-white">Product Details</a></li>
+                <li><a href="./Cart.html" class="hover:text-white">Cart</a></li>
+                <li><a href="./Checkout.html" class="hover:text-white">Checkout</a></li>
+                <li class="relative group "><a href=""
+                        class="hover:text-white flex justify-center items-center">Dropdown<svg
+                            xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M6 9l6 6l6 -6" />
+                        </svg></a>
+                    <ul
+                        class="absolute text-gray-700 w-50 bg-white grid-cols-1 gap-4 p-4  top-8 left-0 hidden group-hover:grid">
+                        <li><a href="" class="hover:text-black">Dropdown 1</a></li>
+                        <li class="dropdowndeep relative">
+                            <a href="" class="hover:text-black flex gap-6 items-center">Dropdown
+                                Deep<svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M6 9l6 6l6 -6" />
+                                </svg>
+                            </a>
+                            <ul
+                                class="absolute text-gray-700 w-50 bg-white grid-cols-1 gap-4 p-4 -top-2 right-full mx-4 shadow-2xl">
+                                <li><a href="" class="hover:text-black">Deep Dropdown 1</a></li>
+                                <li><a href="" class="hover:text-black">Deep Dropdown 2</a></li>
+                                <li><a href="" class="hover:text-black">Deep Dropdown 3</a></li>
+                                <li><a href="" class="hover:text-black">Deep Dropdown 4</a></li>
+                                <li><a href="" class="hover:text-black">Deep Dropdown 5</a></li>
+                            </ul>
+                        </li>
+                        <li><a href="" class="hover:text-black">Dropdown 2</a></li>
+                        <li><a href="" class="hover:text-black">Dropdown 3</a></li>
+                        <li><a href="" class="hover:text-black">Dropdown 4</a></li>
+                    </ul>
+                </li>
+                <li class="group"><a href=""
+                        class="hover:text-white group  flex justify-center items-center megamenu1">Megamenu 1<svg
+                            xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M6 9l6 6l6 -6" />
+                        </svg></a>
+                    <div
+                        class="megamenu1-menue w-10/12 bg-white px-4 absolute left-20 top-11 rounded-lg hidden group-hover:block">
+                        <ul class="w-full flex gap-12 py-4 font-semibold">
+                            <li class="active-item"><a href="">Featured</a></li>
+                            <li><a href="" class="text-black/75">New Arrivals</a></li>
+                            <li><a href="" class="text-black/75">Sale</a></li>
+                            <li><a href="" class="text-black/75">Categories</a></li>
+                        </ul>
+                        <hr class="text-gray-200">
+                        <div class="w-full px-4 py-2 flex gap-6">
+                            <div class="w-1/4">
+                                <img src="./Public/Assets/Images/bag.png" alt="bag" loading="lazy"
+                                    class="w-full h-40 object-cover my-4 hover:scale-110 hover:duration-500">
+
+                                <p class="font-semibold text-black">Premium Headphones</p>
+                                <p class="font-semibold text-black mb-2">$129.99</p>
+
+                                <button class="bg-gray-200 py-2 px-4 rounded-md text-black text-[12px] font-semibold mb-4 
+                            hover:bg-black hover:duration-500 hover:text-white cursor-pointer">View
+                                    Product</button>
+                            </div>
+                            <div class="w-1/4">
+                                <img src="./Public/Assets/Images/chair.png" alt="chair" loading="lazy"
+                                    class="w-full h-40 object-cover my-4 hover:scale-110 hover:duration-500">
+
+                                <p class="font-semibold text-black">Smart Watch</p>
+                                <p class="font-semibold text-black mb-2">$199.99</p>
+
+                                <button class="bg-gray-200 py-2 px-4 rounded-md text-black text-[12px] font-semibold mb-4 
+                            hover:bg-black hover:duration-500 hover:text-white cursor-pointer">View
+                                    Product</button>
+                            </div>
+                            <div class="w-1/4">
+                                <img src="./Public/Assets/Images/glass.png" alt="glass" loading="lazy"
+                                    class="w-full h-40 object-cover my-4 hover:scale-110 hover:duration-500">
+
+                                <p class="font-semibold text-black">Wireless Earbuds</p>
+                                <p class="font-semibold text-black mb-2">$89.99</p>
+
+                                <button class="bg-gray-200 py-2 px-4 rounded-md text-black text-[12px] font-semibold mb-4 
+                            hover:bg-black hover:duration-500 hover:text-white cursor-pointer">View
+                                    Product</button>
+                            </div>
+                            <div class="w-1/4">
+                                <img src="./Public/Assets/Images/hoodi1.png" alt="hoodi1" loading="lazy"
+                                    class="w-full h-40 object-cover my-4 hover:scale-110 hover:duration-500">
+
+                                <p class="font-semibold text-black">Bluetooth Speaker</p>
+                                <p class="font-semibold text-black mb-2">$79.99</p>
+                                <button class="bg-gray-200 py-2 px-4 rounded-md text-black text-[12px] font-semibold mb-4 
+                            hover:bg-black hover:duration-500 hover:text-white cursor-pointer">View
+                                    Product</button>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+                <li class="group"><a href="" class="hover:text-white flex justify-center items-center">Megamenu 2<svg
+                            xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-chevron-down">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M6 9l6 6l6 -6" />
+                        </svg></a>
+                    <div
+                        class="megamenu2-menue w-10/12 bg-white px-4 absolute left-20 top-11 rounded-lg hidden group-hover:block">
+                        <ul class="w-full flex justify-center items-center gap-12 py-4 text-sm font-bold uppercase">
+                            <li class="active-item"><a href="">Woman</a></li>
+                            <li><a href="" class="text-black/75">Man</a></li>
+                            <li><a href="" class="text-black/75">Kids</a></li>
+                        </ul>
+                        <hr class="text-gray-200">
+                        <div class="w-full px-4 pt-2 pb-10 mt-2 grid grid-cols-5">
+                            <div class="sections">
+                                <p>Clothing</p>
+                                <ul class="grid gap-4">
+                                    <li><a href="">Shirts & Tops</a></li>
+                                    <li><a href="">Coats & Outerwear</a></li>
+                                    <li><a href="">Underwear</a></li>
+                                    <li><a href="">Sweatshirts</a></li>
+                                    <li><a href="">Dresses</a></li>
+                                    <li><a href="">Swimwear</a></li>
+                                    <li><a href="">View all</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="sections">
+                                <p>Shoes</p>
+                                <ul class="grid gap-4">
+                                    <li><a href="">Boats</a></li>
+                                    <li><a href="">Sandals</a></li>
+                                    <li><a href="">Heels</a></li>
+                                    <li><a href="">Loafers</a></li>
+                                    <li><a href="">Slippers</a></li>
+                                    <li><a href="">Oxfords</a></li>
+                                    <li><a href="">View all</a></li>
+                                </ul>
+                            </div>
+
+
+                            <div class="sections">
+                                <p>Accessories</p>
+                                <ul class="grid gap-4">
+                                    <li><a href="">Handbags</a></li>
+                                    <li><a href="">Eyewear</a></li>
+                                    <li><a href="">Hats</a></li>
+                                    <li><a href="">Watches</a></li>
+                                    <li><a href="">Jewelry</a></li>
+                                    <li><a href="">Belts</a></li>
+                                    <li><a href="">View all</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="sections">
+                                <p>Speciality Sizes</p>
+                                <ul class="grid gap-4">
+                                    <li><a href="">Plus Size</a></li>
+                                    <li><a href="">Petite</a></li>
+                                    <li><a href="">Wide Shoes</a></li>
+                                    <li><a href="">Narrow Shoes</a></li>
+                                </ul>
+                            </div>
+
+                            <div class="rounded-lg relative">
+                                <p
+                                    class="w-1/2 absolute top-1/3 left-0 text-black text-3xl flex justify-center items-center font-bold ml-6">
+                                    Women's
+                                    Bags Collection
+                                </p>
+                                <button class="bg-black text-white text-md font-semibold px-6 py-2 rounded-lg cursor-pointer hover:-translate-y-1 
+                                    duration-500 absolute bottom-7 left-0 ml-6">Shop
+                                    Now</button>
+                                <img src="./Public/Assets/Images/womancasual.png" alt="womancasual" loading="lazy"
+                                    class="w-full h-full bg-gray-200 object-cover mt-4 overflow-hidden rounded-lg">
+                            </div>
+                        </div>
+                </li>
+                <li><a href="" class="hover:text-white">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+    <section>
+        <div class="bg-gray-100 py-6">
+            <div class="w-[90%] mx-auto lg:flex lg:justify-between">
+                <h2 class=" text-black font-bold text-2xl">ProductDetails</h2>
+                <div>
+                    <a href="./index.html" class="hover:text-black/70">Home</a>
+                    <span class="text-black/30"> / </span>
+                    <span class="text-black/85">ProductDetails</span>
+                </div>
+            </div>
+        </div>
+        <div class="w-[90%] mx-auto mt-10">
+            <div class="w-full lg:flex gap-5">
+                <div class="lg:w-[60%] w-full">
+                    <div class="w-full h-[105vh] shadow-2xl rounded-2xl overflow-hidden mb-5">
+                        <img src="./Public/Assets/Images/detailsbag.png" alt="bag" loading="lazy"
+                            class=" w-full h-full">
+                    </div>
+                    <div class="w-full grid lg:grid-cols-6 grid-cols-4 gap-2">
+                        <div
+                            class="rounded-xl overflow-hidden hover:-translate-y-1 hover:shadow-2xl hover:cursor-pointer hover:bg-white focus:border focus:border-black duration-500">
+                            <img src="./Public/Assets/Images/detailsbag.png" alt="" class="">
+                        </div>
+                        <div
+                            class="rounded-xl overflow-hidden hover:-translate-y-1 hover:shadow-2xl hover:cursor-pointer hover:bg-white duration-500">
+                            <img src="./Public/Assets/Images/detailsbag1.png" alt="" class=" w-full h-full">
+                        </div>
+                        <div
+                            class="rounded-xl overflow-hidden hover:-translate-y-1 hover:shadow- hover:cursor-pointer hover:bg-white duration-500">
+                            <img src="./Public/Assets/Images/detailsbag2.png" alt="" class=" w-full h-full">
+                        </div>
+                        <div
+                            class="rounded-xl overflow-hidden hover:-translate-y-1 hover:shadow- hover:cursor-pointer hover:bg-white duration-500">
+                            <img src="./Public/Assets/Images/detailsbag3.png" alt="" class=" w-full h-full">
+                        </div>
+                        <div
+                            class="rounded-xl overflow-hidden hover:-translate-y-1 hover:shadow-2xl hover:cursor-pointer hover:bg-white duration-500">
+                            <img src="./Public/Assets/Images/detailsbag4.png" alt="" class=" w-full h-full">
+                        </div>
+                        <div
+                            class="rounded-xl overflow-hidden hover:-translate-y-1 hover:shadow-2xl hover:cursor-pointer hover:bg-white duration-500">
+                            <img src="./Public/Assets/Images/detailsbag5.png" alt="" class=" w-full h-full">
+                        </div>
+                    </div>
+                </div>
+                <div class="lg:w-[35%] w-full mt-10 flex flex-col gap-6">
+                    <div class="flex items-center justify-between">
+                        <div class="py-2 px-3 bg-black text-white rounded-full font-bold uppercase text-[12px]">Audio
+                            Equipment
+                        </div>
+                        <div class="flex gap-2 items-center">
+                            <div class="text-yellow-300 flex">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                    fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-star">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                    fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-star">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                    fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-star">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                    fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-star">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M8.243 7.34l-6.38 .925l-.113 .023a1 1 0 0 0 -.44 1.684l4.622 4.499l-1.09 6.355l-.013 .11a1 1 0 0 0 1.464 .944l5.706 -3l5.693 3l.1 .046a1 1 0 0 0 1.352 -1.1l-1.091 -6.355l4.624 -4.5l.078 -.085a1 1 0 0 0 -.633 -1.62l-6.38 -.926l-2.852 -5.78a1 1 0 0 0 -1.794 0l-2.853 5.78z" />
+                                </svg>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="icon icon-tabler icons-tabler-filled icon-tabler-star-half">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M12 1a.993 .993 0 0 1 .823 .443l.067 .116l2.852 5.781l6.38 .925c.741 .108 1.08 .94 .703 1.526l-.07 .095l-.078 .086l-4.624 4.499l1.09 6.355a1.001 1.001 0 0 1 -1.249 1.135l-.101 -.035l-.101 -.046l-5.693 -3l-5.706 3c-.105 .055 -.212 .09 -.32 .106l-.106 .01a1.003 1.003 0 0 1 -1.038 -1.06l.013 -.11l1.09 -6.355l-4.623 -4.5a1.001 1.001 0 0 1 .328 -1.647l.113 -.036l.114 -.023l6.379 -.925l2.853 -5.78a.968 .968 0 0 1 .904 -.56zm0 3.274v12.476a1 1 0 0 1 .239 .029l.115 .036l.112 .05l4.363 2.299l-.836 -4.873a1 1 0 0 1 .136 -.696l.07 -.099l.082 -.09l3.546 -3.453l-4.891 -.708a1 1 0 0 1 -.62 -.344l-.073 -.097l-.06 -.106l-2.183 -4.424z" />
+                                </svg>
+                            </div>
+                            <p class=" text-black/50 text-md">(127 reviews)</p>
+                        </div>
+                    </div>
+                    <p class="font-bold text-4xl">Mauris tempus cursus magna vel scelerisque nisl consectetur</p>
+                    <p class="flex gap-4"><span class="font-bold text-3xl">$189.99</span><del
+                            class="text-black/40 text-xl mt-2">$239.99</del></p>
+                    <div class="flex gap-4">
+                        <p class="text-green-600 font-semibold">Save $50.00</p>
+                        <div class="py-1 px-2 bg-red-700 text-white rounded-full font-bold text-[12px]">(21% off)
+                        </div>
+                    </div>
+                    <p class="text-black/60">Lorem ipsum dolor sit amet consectetur adipisicing elit. Beatae commodi
+                        maiores, rem cum eligendi dolorem unde dicta nemo corrupti porro ad consequuntur ab facilis
+                        similique non consequatur animi rerum impedit!</p>
+                    <div class="bg-green-100 w-full flex justify-between p-4 rounded-xl border border-green-200">
+                        <div class="flex gap-2 items-center">
+                            <div
+                                class="w-5 h-5 rounded-full bg-green-600 text-white flex justify-center items-center hover:cursor-pointer">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                    fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                    stroke-linejoin="round"
+                                    class="icon icon-tabler icons-tabler-outline icon-tabler-check">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path d="M5 12l5 5l10 -10" />
+                                </svg>
+                            </div>
+                            <p class="font-bold">Available</p>
+                        </div>
+                        <p class="text-black/50">Only 18 items remaining</p>
+                    </div>
+                    <div class="flex flex-col gap-10">
+                        <div class="flex flex-col gap-2">
+                            <p class="font-bold">Available Colors:</p>
+                            <div class="flex items-center gap-3">
+                                <div class="w-13 h-13 rounded-full border-3 flex justify-center items-center ">
+                                    <div
+                                        class="w-10 h-10 rounded-full bg-black text-white flex justify-center items-center hover:cursor-pointer">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17"
+                                            viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
+                                            stroke-linecap="round" stroke-linejoin="round"
+                                            class="icon icon-tabler icons-tabler-outline icon-tabler-check">
+                                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                            <path d="M5 12l5 5l10 -10" />
+                                        </svg>
+                                    </div>
+                                </div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-gray-100 hover:scale-120 hover:shadow-xl hover:cursor-pointer duration-300">
+                                </div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-blue-800 hover:scale-120 hover:shadow-xl hover:cursor-pointer duration-300">
+                                </div>
+                                <div
+                                    class="w-10 h-10 rounded-full bg-green-700 hover:scale-120 hover:shadow-xl hover:cursor-pointer duration-300">
+                                </div>
+                            </div>
+                            <p><span class="text-black/50">Selected: </span><span class="font-bold text-sm">Midnight
+                                    Black</span></p>
+                        </div>
+                        <div class="flex gap-4 items-center">
+                            <p class="font-bold">Quantity:</p>
+                            <div
+                                class="font-semibold w-35 h-12 border-2 border-gray-200 rounded-xl flex justify-center items-center">
+                                <button
+                                    class="w-1/3 h-full text-black/50 border-gray-200 cursor-pointer flex justify-center items-center hover:bg-gray-200">-</button>
+
+                                <input type="number" class="w-1/3 h-full text-center focus:outline-0"></input>
+                                <button
+                                    class="w-1/3 h-full text-black/80 border-gray-200 cursor-pointer flex justify-center items-center hover:bg-gray-200">+</button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="flex md:flex-row flex-col gap-2 w-full">
+                        <button
+                            class="md:w-[42%] w-full bg-black text-white font-bold text-sm py-4 rounded-xl cursor-pointer flex items-center justify-center gap-1 hover:-translate-y-1 hover:shadow-2xl duration-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-clipboard-plus">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M9 5h-2a2 2 0 0 0 -2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2 -2v-12a2 2 0 0 0 -2 -2h-2" />
+                                <path d="M9 5a2 2 0 0 1 2 -2h2a2 2 0 0 1 2 2a2 2 0 0 1 -2 2h-2a2 2 0 0 1 -2 -2" />
+                                <path d="M10 14h4" />
+                                <path d="M12 12v4" />
+                            </svg>
+                            Add to Cart</button>
+                        <button
+                            class="md:w-[42%] w-full border-2 font-bold text-sm py-4 rounded-xl cursor-pointer flex items-center justify-center gap-1 hover:-translate-y-1 hover:shadow-2xl hover:bg-black hover:text-white duration-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-bolt">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M13 3l0 7l6 0l-8 11l0 -7l-6 0l8 -11" />
+                            </svg>
+                            Buy Now</button>
+                        <button
+                            class="md:w-[12%] w-15 border-2 border-gray-200 text-black/40 py-4 rounded-xl cursor-pointer flex items-center justify-center gap-1 hover:-translate-y-1 hover:shadow-2xl hover:bg-red-600 hover:text-white duration-500">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round" class="icon icon-tabler icons-tabler-outline icon-tabler-heart">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M19.5 12.572l-7.5 7.428l-7.5 -7.428a5 5 0 1 1 7.5 -6.566a5 5 0 1 1 7.5 6.572" />
+                            </svg>
+                        </button>
+                    </div>
+                    <div class="border border-gray-200 rounded-2xl flex flex-col gap-2 p-6">
+                        <p class="text-black/65 text-md flex gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-truck text-black">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M5 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                                <path d="M15 17a2 2 0 1 0 4 0a2 2 0 1 0 -4 0" />
+                                <path d="M5 17h-2v-11a1 1 0 0 1 1 -1h9v12m-4 0h6m4 0h2v-6h-8m0 -5h5l3 5" />
+                            </svg>
+                            Free delivery on orders over $75
+                        </p>
+                        <p class="text-black/65 text-md flex gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-reload  text-black">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M19.933 13.041a8 8 0 1 1 -9.925 -8.788c3.899 -1 7.935 1.007 9.425 4.747" />
+                                <path d="M20 4v5h-5" />
+                            </svg>
+                            45-day hassle-free returns
+                        </p>
+                        <p class="text-black/65 text-md flex gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-shield-check text-black">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M11.998 2l.118 .007l.059 .008l.061 .013l.111 .034a.993 .993 0 0 1 .217 .112l.104 .082l.255 .218a11 11 0 0 0 7.189 2.537l.342 -.01a1 1 0 0 1 1.005 .717a13 13 0 0 1 -9.208 16.25a1 1 0 0 1 -.502 0a13 13 0 0 1 -9.209 -16.25a1 1 0 0 1 1.005 -.717a11 11 0 0 0 7.531 -2.527l.263 -.225l.096 -.075a.993 .993 0 0 1 .217 -.112l.112 -.034a.97 .97 0 0 1 .119 -.021l.115 -.007zm3.71 7.293a1 1 0 0 0 -1.415 0l-3.293 3.292l-1.293 -1.292l-.094 -.083a1 1 0 0 0 -1.32 1.497l2 2l.094 .083a1 1 0 0 0 1.32 -.083l4 -4l.083 -.094a1 1 0 0 0 -.083 -1.32z" />
+                            </svg>
+                            3-year manufacturer warranty
+                        </p>
+                        <p class="text-black/65 text-md flex gap-2">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-headset text-black">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M4 14v-3a8 8 0 1 1 16 0v3" />
+                                <path d="M18 19c0 1.657 -2.686 3 -6 3" />
+                                <path d="M4 14a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-3" />
+                                <path
+                                    d="M15 14a2 2 0 0 1 2 -2h1a2 2 0 0 1 2 2v3a2 2 0 0 1 -2 2h-1a2 2 0 0 1 -2 -2v-3" />
+                            </svg>
+                            24/7 customer support available
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div>
+                <div class="border border-gray-200 shadow-xl my-10 p-2 rounded-xl h-20 flex items-center">
+                    <button
+                        class="w-[32%] bg-black h-full text-white font-bold rounded-xl cursor-pointer">Overview</button>
+                    <button class="w-[32%] h-full text-black/40 font-bold rounded-xl cursor-pointer hover:text-black">Technical
+                        Details</button>
+                    <button class="w-[32%] h-full text-black/40 font-bold rounded-xl cursor-pointer hover:text-black">Reviews
+                        (127)</button>
+                </div>
+                hhhh
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-black pt-10">
+        <div class="w-[90%] mx-auto pt-4 pb-20 lg:flex md:grid md:grid-cols-2 md:gap-8 grid grid-cols-1 gap-10">
+            <ul class="grid lg:w-[35%] md:text-start md:gap-2 text-center gap-6 ">
+                <li class="text-white text-3xl font-bold"><a href="./index.html">NiceShop</a></li>
+                <li class="text-white/80 text-md">Lorem ipsum dolor sit met consectetur adipisicing elit. Odit magnam
+                    porro
+                    aut velit unde sint quidem corrupti ut placeat optio!z</li>
+                <li class="text-white/80 text-md">Connect With Us</li>
+                <div class="flex gap-3 md:justify-start justify-center">
+                    <a href="">
+                        <div
+                            class="w-8 h-8 flex justify-center items-center bg-white/10 rounded-lg hover:bg-white hover:-translate-y-1 duration-300 group">
+                            <div
+                                class="w-4 h-4 flex justify-center items-center bg-white rounded-full group-hover:hidden">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                    fill="currentColor"
+                                    class="icon icon-tabler icons-tabler-filled icon-tabler-brand-facebook">
+                                    <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                    <path
+                                        d="M18 2a1 1 0 0 1 .993 .883l.007 .117v4a1 1 0 0 1 -.883 .993l-.117 .007h-3v1h3a1 1 0 0 1 .991 1.131l-.02 .112l-1 4a1 1 0 0 1 -.858 .75l-.113 .007h-2v6a1 1 0 0 1 -.883 .993l-.117 .007h-4a1 1 0 0 1 -.993 -.883l-.007 -.117v-6h-2a1 1 0 0 1 -.993 -.883l-.007 -.117v-4a1 1 0 0 1 .883 -.993l.117 -.007h2v-1a6 6 0 0 1 5.775 -5.996l.225 -.004h3z" />
+                                </svg>
+                            </div>
+                        </div>
+                    </a>
+
+                    <a href="">
+                        <div
+                            class="w-8 h-8 flex justify-center items-center text-white bg-white/10 rounded-lg hover:bg-white hover:-translate-y-1 duration-300 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-instagram">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M4 8a4 4 0 0 1 4 -4h8a4 4 0 0 1 4 4v8a4 4 0 0 1 -4 4h-8a4 4 0 0 1 -4 -4l0 -8" />
+                                <path d="M9 12a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                                <path d="M16.5 7.5v.01" />
+                            </svg>
+                        </div>
+                    </a>
+
+
+                    <a href="">
+                        <div
+                            class="w-8 h-8 flex justify-center items-center text-white bg-white/10 rounded-lg hover:bg-white hover:-translate-y-1 duration-300 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="17" height="17" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-x">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path d="M4 4l11.733 16h4.267l-11.733 -16l-4.267 0" />
+                                <path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <a href="">
+                        <div
+                            class="w-8 h-8 flex justify-center items-center text-white bg-white/10 rounded-lg hover:bg-white hover:-translate-y-1 duration-300 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-brand-tiktok">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M16.083 2h-4.083a1 1 0 0 0 -1 1v11.5a1.5 1.5 0 1 1 -2.519 -1.1l.12 -.1a1 1 0 0 0 .399 -.8v-4.326a1 1 0 0 0 -1.23 -.974a7.5 7.5 0 0 0 1.73 14.8l.243 -.005a7.5 7.5 0 0 0 7.257 -7.495v-2.7l.311 .153c1.122 .53 2.333 .868 3.59 .993a1 1 0 0 0 1.099 -.996v-4.033a1 1 0 0 0 -.834 -.986a5.005 5.005 0 0 1 -4.097 -4.096a1 1 0 0 0 -.986 -.835z" />
+                            </svg>
+                        </div>
+                    </a>
+                    <a href="">
+                        <div
+                            class="w-8 h-8 flex justify-center items-center text-white bg-white/10 rounded-lg hover:bg-white hover:-translate-y-1 duration-300 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-brand-pinterest">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M17 3.34a10 10 0 0 1 -8.512 18.023l2.364 -5.315a3.5 3.5 0 0 0 2.398 .952c2.708 0 4.75 -2.089 4.75 -5a6 6 0 1 0 -11.64 2.041a1 1 0 1 0 1.88 -.682a4 4 0 1 1 7.76 -1.36c0 1.818 -1.156 3.001 -2.75 3.001c-.609 0 -1.153 -.361 -1.478 -1.022l1.142 -2.572a1 1 0 0 0 -1.828 -.812l-4.392 9.882a10 10 0 0 1 -4.694 -8.476l.005 -.324a10 10 0 0 1 14.995 -8.336" />
+                            </svg>
+                        </div>
+                    </a>
+
+                    <a href="">
+                        <div
+                            class="w-8 h-8 flex justify-center items-center text-white bg-white/10 rounded-lg hover:bg-white hover:-translate-y-1 duration-300 ">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-brand-youtube">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M18 3a5 5 0 0 1 5 5v8a5 5 0 0 1 -5 5h-12a5 5 0 0 1 -5 -5v-8a5 5 0 0 1 5 -5zm-9 6v6a1 1 0 0 0 1.514 .857l5 -3a1 1 0 0 0 0 -1.714l-5 -3a1 1 0 0 0 -1.514 .857z" />
+                            </svg>
+                        </div>
+                    </a>
+
+
+
+                </div>
+            </ul>
+
+            <ul class="grid lg:w-[15%] gap-2 md:text-start text-center xl:text-md lg:text-sm">
+                <li
+                    class="text-white text-xl font-semibold mb-6 relative before:content-[''] before:w-10 before:h-0.5 before:bg-white before:absolute 
+                    before:-bottom-2 md:before:left-0 md:before:translate-x-0 md:-left-4  before:left-1/2 before:-translate-x-1/2  ">
+                    Shop</li>
+                <li class="text-white relative md:before:content-['\2192'] before:text-white before:absolute 
+                before:top-0 md:before:-left-4">
+                    <a href="" class="text-white/80 hover:text-white ">New Arrivals</a>
+                </li>
+                <li class="text-white relative before:text-white before:absolute 
+                before:top-0 md:before:-left-4 md:before:content-['\2192']"><a href=""
+                        class="text-white/80 hover:text-white">Bestsellers</a></li>
+                <li class="text-white relative md:before:content-['\2192'] before:text-white before:absolute 
+                before:top-0 md:before:-left-4"><a href="" class="text-white/80 hover:text-white">Women's Clothing</a>
+                </li>
+                <li class="text-white relative md:before:content-['\2192'] before:text-white before:absolute 
+                before:top-0 md:before:-left-4"><a href="" class="text-white/80 hover:text-white">Men's Clothing</a>
+                </li>
+                <li class="text-white relative md:before:content-['\2192'] before:text-white before:absolute 
+                before:top-0 md:before:-left-4"><a href="" class="text-white/80 hover:text-white">Accessories</a></li>
+                <li class="text-white relative md:before:content-['\2192'] before:text-white before:absolute 
+                before:top-0 md:before:-left-4"><a href="" class="text-white/80 hover:text-white">Sale</a></li>
+            </ul>
+
+            <ul class="grid lg:w-[15%] gap-2 md:text-start text-center xl:text-md lg:text-sm">
+                <li
+                    class="text-white text-xl font-semibold mb-6 relative before:content-[''] before:w-10 before:h-0.5 before:bg-white before:absolute 
+                    before:-bottom-2 md:before:left-0 md:before:translate-x-0 md:-left-4 before:left-1/2 before:-translate-x-1/2 ">
+                    Support</li>
+                <li class="text-white relative before:text-white before:absolute 
+                before:top-0 md:before:-left-4 md:before:content-['\2192']"><a href=""
+                        class="text-white/80 hover:text-white">Help Center</a></li>
+                <li class="text-white relative before:text-white before:absolute 
+                before:top-0 md:before:-left-4 md:before:content-['\2192']"><a href=""
+                        class="text-white/80 hover:text-white">Order Status</a></li>
+                <li class="text-white relative before:text-white before:absolute 
+                before:top-0 md:before:-left-4 md:before:content-['\2192']"><a href=""
+                        class="text-white/80 hover:text-white">Shipping Info</a></li>
+                <li class="text-white relative before:text-white before:absolute 
+                before:top-0 md:before:-left-4 md:before:content-['\2192']"><a href=""
+                        class="text-white/80 hover:text-white">Returns & Exchanges</a></li>
+                <li class="text-white relative before:text-white before:absolute 
+                before:top-0 md:before:-left-4 md:before:content-['\2192']"><a href=""
+                        class="text-white/80 hover:text-white">Size Guide</a></li>
+                <li class="text-white relative before:text-white before:absolute 
+                before:top-0 md:before:-left-4 md:before:content-['\2192']"><a href=""
+                        class="text-white/80 hover:text-white">Contact Us</a></li>
+            </ul>
+
+            <ul class="grid lg:w-[35%] gap-2 md:text-start text-center xl:text-md lg:text-sm text-[14px]">
+                <li class="text-white text-xl font-semibold mb-6 relative before:content-[''] before:w-10 before:h-0.5 before:bg-white before:absolute 
+                    before:-bottom-2 md:before:left-0 md:before:translate-x-0 before:left-1/2 before:-translate-x-1/2">
+                    Contact Information
+                </li>
+                <li class="text-white/80 flex gap-2 md:justify-start  justify-center "><svg
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-map-pin text-white">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M9 11a3 3 0 1 0 6 0a3 3 0 0 0 -6 0" />
+                        <path d="M17.657 16.657l-4.243 4.243a2 2 0 0 1 -2.827 0l-4.244 -4.243a8 8 0 1 1 11.314 0" />
+                    </svg>
+                    123 Fashion Street, New York, NY 10001
+                </li>
+                <li class="text-white/80 flex gap-2  md:justify-start  justify-center"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-phone">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M5 4h4l2 5l-2.5 1.5a11 11 0 0 0 5 5l1.5 -2.5l5 2v4a2 2 0 0 1 -2 2a16 16 0 0 1 -15 -15a2 2 0 0 1 2 -2" />
+                    </svg>+1 (555) 123-4567</li>
+                <li class="text-white/80 flex gap-2 md:justify-start  justify-center"><svg
+                        xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor" class="icon icon-tabler icons-tabler-filled icon-tabler-mail">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M22 7.535v9.465a3 3 0 0 1 -2.824 2.995l-.176 .005h-14a3 3 0 0 1 -2.995 -2.824l-.005 -.176v-9.465l9.445 6.297l.116 .066a1 1 0 0 0 .878 0l.116 -.066l9.445 -6.297z" />
+                        <path
+                            d="M19 4c1.08 0 2.027 .57 2.555 1.427l-9.555 6.37l-9.555 -6.37a2.999 2.999 0 0 1 2.354 -1.42l.201 -.007h14z" />
+                    </svg>hello@example.com</li>
+                <li class="text-white/80 flex md:justify-start  justify-center">
+                    <div class="flex gap-2">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                            class="icon icon-tabler icons-tabler-outline icon-tabler-clock-hour-4">
+                            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                            <path d="M3 12a9 9 0 1 0 18 0a9 9 0 1 0 -18 0" />
+                            <path d="M12 12l3 2" />
+                            <path d="M12 7v5" />
+                        </svg>
+                        <div>
+                            <p>Monday-Friday: 9am-6pm</p>
+                            <p>Saturday: 10am-4pm</p>
+                            <p>Sunday: Closed</p>
+                        </div>
+                    </div>
+
+
+                </li>
+                <ul class="flex gap-2 md:justify-start justify-center">
+                    <li><button
+                            class="bg-white/10 text-white text-sm font-semibold px-2 py-3 flex items-center gap-2 cursor-pointer rounded-lg hover:bg-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="currentColor"
+                                class="icon icon-tabler icons-tabler-filled icon-tabler-brand-apple">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M15.079 5.999l.239 .012c1.43 .097 3.434 1.013 4.508 2.586a1 1 0 0 1 -.344 1.44c-.05 .028 -.372 .158 -.497 .217a4.15 4.15 0 0 0 -.722 .431c-.614 .461 -.948 1.009 -.942 1.694c.01 .885 .339 1.454 .907 1.846c.208 .143 .436 .253 .666 .33c.126 .043 .426 .116 .444 .122a1 1 0 0 1 .662 .942c0 2.621 -3.04 6.381 -5.286 6.381c-.79 0 -1.272 -.091 -1.983 -.315l-.098 -.031c-.463 -.146 -.702 -.192 -1.133 -.192c-.52 0 -.863 .06 -1.518 .237l-.197 .053c-.575 .153 -.964 .226 -1.5 .248c-2.749 0 -5.285 -5.093 -5.285 -9.072c0 -3.87 1.786 -6.92 5.286 -6.92c.297 0 .598 .045 .909 .128c.403 .107 .774 .26 1.296 .508c.787 .374 .948 .44 1.009 .44h.016c.03 -.003 .128 -.047 1.056 -.457c1.061 -.467 1.864 -.685 2.746 -.616l-.24 -.012z" />
+                                <path d="M14 1a1 1 0 0 1 1 1a3 3 0 0 1 -3 3a1 1 0 0 1 -1 -1a3 3 0 0 1 3 -3z" />
+                            </svg>
+                            App Store</button></li>
+                    <li><button
+                            class="bg-white/10 text-white text-sm font-semibold px-2 py-3 flex items-center gap-2 cursor-pointer rounded-lg hover:bg-white">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                                fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                                stroke-linejoin="round"
+                                class="icon icon-tabler icons-tabler-outline icon-tabler-brand-google-play">
+                                <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                                <path
+                                    d="M4 3.71v16.58a.7 .7 0 0 0 1.05 .606l14.622 -8.42a.55 .55 0 0 0 0 -.953l-14.622 -8.419a.7 .7 0 0 0 -1.05 .607l0 -.001" />
+                                <path d="M15 9l-10.5 11.5" />
+                                <path d="M4.5 3.5l10.5 11.5" />
+                            </svg>
+                            Google Play</button></li>
+                </ul>
+            </ul>
+        </div>
+        <hr class="bg-white/20 w-full h-0.5">
+        <div class="w-[90%] mx-auto py-6 lg:flex lg:justify-between ">
+            <div class="md:text-start text-center">
+                <p class="text-white/70 text-sm font-medium">&copy; Copyright <span
+                        class=" text-white font-bold">NiceShop</span>. All Rights Reserved.</p>
+                <p class="text-white/70 text-[12px]">Designed by <a href=""
+                        class=" text-white font-semibold">BootstrapMade</a></p>
+            </div>
+            <div class="flex gap-4 justify-center items-center lg:mt-0 mt-4 ">
+                <div class="text-white/70 flex gap-2  items-center justify-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+                        stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+                        class="icon icon-tabler icons-tabler-outline icon-tabler-calendar-event hover:text-white">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path d="M4 7a2 2 0 0 1 2 -2h12a2 2 0 0 1 2 2v12a2 2 0 0 1 -2 2h-12a2 2 0 0 1 -2 -2l0 -12" />
+                        <path d="M16 3l0 4" />
+                        <path d="M8 3l0 4" />
+                        <path d="M4 11l16 0" />
+                        <path d="M8 15h2v2h-2l0 -2" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="icon icon-tabler icons-tabler-filled icon-tabler-brand-paypal hover:text-white">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M12.5 2c3.113 0 5.309 1.785 5.863 4.565c1.725 1.185 2.637 3.152 2.637 5.435c0 2.933 -2.748 5.384 -5.783 5.496l-.217 .004h-1.754l-.466 2.8a1.998 1.998 0 0 1 -1.823 1.597l-.157 .003h-2.68a1.5 1.5 0 0 1 -1.182 -.54a1.495 1.495 0 0 1 -.348 -1.07l.042 -.29h-1.632c-1.004 0 -1.914 -.864 -1.994 -1.857l-.006 -.143l.01 -.141l1.993 -13.954l.003 -.048c.072 -.894 .815 -1.682 1.695 -1.832l.156 -.02l.143 -.005h5.5zm5.812 7.35l-.024 .087c-.706 2.403 -3.072 4.436 -5.555 4.557l-.233 .006h-2.503v.05l-.025 .183l-1.2 5a1.007 1.007 0 0 1 -.019 .07l-.088 .597h2.154l.595 -3.564a1 1 0 0 1 .865 -.829l.121 -.007h2.6c2.073 0 4 -1.67 4 -3.5c0 -1.022 -.236 -1.924 -.688 -2.65z" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="icon icon-tabler icons-tabler-filled icon-tabler-brand-apple hover:text-white">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M15.079 5.999l.239 .012c1.43 .097 3.434 1.013 4.508 2.586a1 1 0 0 1 -.344 1.44c-.05 .028 -.372 .158 -.497 .217a4.15 4.15 0 0 0 -.722 .431c-.614 .461 -.948 1.009 -.942 1.694c.01 .885 .339 1.454 .907 1.846c.208 .143 .436 .253 .666 .33c.126 .043 .426 .116 .444 .122a1 1 0 0 1 .662 .942c0 2.621 -3.04 6.381 -5.286 6.381c-.79 0 -1.272 -.091 -1.983 -.315l-.098 -.031c-.463 -.146 -.702 -.192 -1.133 -.192c-.52 0 -.863 .06 -1.518 .237l-.197 .053c-.575 .153 -.964 .226 -1.5 .248c-2.749 0 -5.285 -5.093 -5.285 -9.072c0 -3.87 1.786 -6.92 5.286 -6.92c.297 0 .598 .045 .909 .128c.403 .107 .774 .26 1.296 .508c.787 .374 .948 .44 1.009 .44h.016c.03 -.003 .128 -.047 1.056 -.457c1.061 -.467 1.864 -.685 2.746 -.616l-.24 -.012z" />
+                        <path d="M14 1a1 1 0 0 1 1 1a3 3 0 0 1 -3 3a1 1 0 0 1 -1 -1a3 3 0 0 1 3 -3z" />
+                    </svg>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="icon icon-tabler icons-tabler-filled icon-tabler-brand-google hover:text-white">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M12 2a9.96 9.96 0 0 1 6.29 2.226a1 1 0 0 1 .04 1.52l-1.51 1.362a1 1 0 0 1 -1.265 .06a6 6 0 1 0 2.103 6.836l.001 -.004h-3.66a1 1 0 0 1 -.992 -.883l-.007 -.117v-2a1 1 0 0 1 1 -1h6.945a1 1 0 0 1 .994 .89c.04 .367 .061 .737 .061 1.11c0 5.523 -4.477 10 -10 10s-10 -4.477 -10 -10s4.477 -10 10 -10z" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="icon icon-tabler icons-tabler-filled icon-tabler-home hover:text-white">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M12.707 2.293l9 9c.63 .63 .184 1.707 -.707 1.707h-1v6a3 3 0 0 1 -3 3h-1v-7a3 3 0 0 0 -2.824 -2.995l-.176 -.005h-2a3 3 0 0 0 -3 3v7h-1a3 3 0 0 1 -3 -3v-6h-1c-.89 0 -1.337 -1.077 -.707 -1.707l9 -9a1 1 0 0 1 1.414 0m.293 11.707a1 1 0 0 1 1 1v7h-4v-7a1 1 0 0 1 .883 -.993l.117 -.007z" />
+                    </svg>
+
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"
+                        fill="currentColor"
+                        class="icon icon-tabler icons-tabler-filled icon-tabler-cash-banknote hover:text-white">
+                        <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+                        <path
+                            d="M19 5a3 3 0 0 1 3 3v8a3 3 0 0 1 -3 3h-14a3 3 0 0 1 -3 -3v-8a3 3 0 0 1 3 -3zm-7 4a3 3 0 0 0 -2.996 2.85l-.004 .15a3 3 0 1 0 3 -3m6.01 2h-.01a1 1 0 0 0 0 2h.01a1 1 0 0 0 0 -2m-12 0h-.01a1 1 0 1 0 .01 2a1 1 0 0 0 0 -2" />
+                    </svg>
+
+                </div>
+                <div class="sm:flex hidden gap-4 items-center justify-center">
+                    <a href="" class="text-white/60 text-sm hover:text-white">Terms</a>
+                    <a href="" class="text-white/60 text-sm hover:text-white">Privacy</a>
+                    <a href="" class="text-white/60 text-sm hover:text-white">Cookies</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <div class="w-10 h-10 bg-black text-white fixed right-4 bottom-4 flex justify-center items-center rounded-sm"><svg
+            xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
+            stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"
+            class="icon icon-tabler icons-tabler-outline icon-tabler-arrow-narrow-up">
+            <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+            <path d="M12 5l0 14" />
+            <path d="M16 9l-4 -4" />
+            <path d="M8 9l4 -4" />
+        </svg></div>
+</body>
+
+</html>
